@@ -2,3 +2,5 @@ Welcome to the vivek wiki!
 # Introduction
 this is y first Repository made for Education purpose.
 please stay connected to find out more.
+# Disclaimer
+This website is created by vivek kushwah as a project while working in learnvern.
