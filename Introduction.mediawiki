@@ -1,12 +1,12 @@
 Welcome to the vivek wiki!
-# Introduction
+## Introduction
 this is y first Repository made for Education purpose.
 please stay connected to find out more.
-# About Repository 
+## About Repository 
 Something about why  and when this was created.
-# About Me 
+## About Me 
 ___
 Hello Friends,
 vivek kushwah here, Explaining how to make a new wiki page for a GitHub repository,
-# Disclaimer
+## Disclaimer
 This website is created by vivek kushwah as a project while working in learnvern.
